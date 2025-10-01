@@ -196,16 +196,6 @@ body {
     color: rgba(31, 41, 55, 0.8);
 }
 
-.scan-tips {
-    text-align: center;
-    color: #6b7280;
-    font-size: 0.9rem;
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
 .download-button {
     display: inline-flex;
     align-items: center;
