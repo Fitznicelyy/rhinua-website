@@ -50,22 +50,39 @@
         <p>The facial scanning occurs entirely on your device using Apple's ARKit technology. Only the calculated measurements are transmitted to our servers.</p>
 
         <h3>2.3 Order Information</h3>
-        <p>When you place an order, we collect and store:</p>
+        <p>When you place an order, we collect and store the following in Firebase:</p>
         <ul>
-            <li>Order date and time</li>
-            <li>Calculated nasal measurements (geometry data only)</li>
-            <li>Shipping address</li>
+            <li>Order creation and update timestamps</li>
+            <li>Product specifications (color, material)</li>
+            <li>Measurement ID and name (reference to your scan)</li>
             <li>Order status</li>
-            <li>Product specifications</li>
+            <li>Order version</li>
+            <li>Payment Intent ID (from Stripe)</li>
+            <li>Stripe Customer ID</li>
+            <li>Total amount</li>
         </ul>
-        <p>This information is stored in Firebase and is necessary for order fulfillment.</p>
+        <p><strong>What we send to our business email for order fulfillment:</strong></p>
+        <ul>
+            <li>Your name, email, phone number</li>
+            <li>Shipping address</li>
+            <li>Product details (material, color, measurement name)</li>
+            <li>Payment details (Payment Intent ID, Customer ID, amount)</li>
+            <li>Measurement data file (measurements.scad) containing the geometric calculations for manufacturing</li>
+        </ul>
+        <p>The email containing this information, including the measurement file, is automatically deleted after 30 days.</p>
 
         <h3>2.4 Payment Information</h3>
-        <p><strong>We do not collect or store payment information.</strong> All payment processing is handled securely by Stripe, a third-party payment processor. Stripe collects:</p>
+        <p><strong>We do not collect or store your payment card details.</strong> All payment processing is handled securely by Stripe, a third-party payment processor. We only store:</p>
+        <ul>
+            <li>Payment Intent ID (order reference from Stripe)</li>
+            <li>Stripe Customer ID (for order tracking)</li>
+            <li>Total amount paid</li>
+        </ul>
+        <p>Stripe collects and securely processes:</p>
         <ul>
             <li>Credit/debit card information</li>
             <li>Billing address</li>
-            <li>Payment transaction details</li>
+            <li>Complete payment transaction details</li>
         </ul>
         <p>Please refer to Stripe's Privacy Policy for information on how they handle your payment data.</p>
 
@@ -150,10 +167,10 @@
 
         <h2>5. Data Retention</h2>
         <ul>
-            <li><strong>Order information:</strong> Retained as long as necessary for business and legal purposes</li>
-            <li><strong>Measurement data (email):</strong> Automatically deleted after 30 days</li>
+            <li><strong>Order information in Firebase:</strong> Retained as long as necessary for business, legal, and warranty purposes</li>
+            <li><strong>Order email (with measurement file and customer details):</strong> Automatically deleted after 30 days</li>
             <li><strong>Account information:</strong> Retained until you delete your account</li>
-            <li><strong>Facial scan data:</strong> Not retained; only calculated measurements are kept</li>
+            <li><strong>Facial scan data:</strong> Not retained on our servers; only calculated measurements are kept in the email (deleted after 30 days)</li>
         </ul>
 
         <h2>6. Biometric Data</h2>
@@ -194,7 +211,7 @@
             <li>Request correction of inaccurate information</li>
             <li>Request a copy of your data</li>
         </ul>
-        <p>Contact us at [your email] to exercise these rights.</p>
+        <p>Contact us at rhinua.help@gmail.com to exercise these rights.</p>
 
         <h3>8.2 Account Deletion</h3>
         <p>You may delete your account at any time through the App settings. Upon deletion:</p>
@@ -208,7 +225,7 @@
         <p>You can opt out of non-essential communications by:</p>
         <ul>
             <li>Adjusting your notification settings in the App</li>
-            <li>Contacting us at [your email]</li>
+            <li>Contacting us at rhinua.help@gmail.com</li>
         </ul>
         <p>You cannot opt out of essential order-related communications.</p>
 
@@ -237,7 +254,7 @@
         <p>We will not discriminate against you for exercising your privacy rights.</p>
 
         <h3>10.5 How to Exercise Your Rights</h3>
-        <p>To exercise these rights, contact us at [your email]. We will verify your identity before processing your request.</p>
+        <p>To exercise these rights, contact us at rhinua.help@gmail.com. We will verify your identity before processing your request.</p>
 
         <h2>11. European Privacy Rights (GDPR)</h2>
         <p>If you are in the European Economic Area (EEA), you have rights under GDPR:</p>
@@ -289,9 +306,7 @@
         <h2>16. Contact Us</h2>
         <p>If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
         <p><strong>Rhinua</strong><br>
-        [Your Business Address]<br>
-        Email: [Your Email Address]<br>
-        Phone: [Your Phone Number]</p>
+        Email: rhinua.help@gmail.com</p>
         <p>For privacy-specific inquiries, please use the subject line "Privacy Inquiry."</p>
 
         <h2>17. Data Protection Officer</h2>
