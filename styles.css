@@ -40,6 +40,23 @@ body {
     font-weight: 700;
     color: #1f2937;
     text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.logo-img {
+    height: 40px;
+    width: 40px;
+    display: block;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .nav-links {
@@ -70,6 +87,15 @@ body {
     padding: 2rem 2rem 4rem;
     max-width: 1000px;
     margin: 0 auto;
+}
+
+.hero-logo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    display: block;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .hero h1 {
@@ -286,6 +312,17 @@ body {
 
 /* Mobile Responsive */
 @media (max-width: 768px) {
+    .logo-img {
+        height: 32px;
+        width: 32px;
+    }
+    
+    .hero-logo {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 1rem;
+    }
+
     .hero h1 {
         font-size: 2.5rem;
     }
@@ -339,6 +376,16 @@ body {
 }
 
 @media (max-width: 480px) {
+    .logo-img {
+        height: 28px;
+        width: 28px;
+    }
+    
+    .hero-logo {
+        width: 70px;
+        height: 70px;
+    }
+
     .hero h1 {
         font-size: 2rem;
     }
