@@ -2,69 +2,72 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Rhinua</title>
-    <link rel="stylesheet" href="content.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About · Rhinua</title>
+    <meta name="description" content="Why Rhinua makes nasal dilators that fit your nose.">
+    <meta name="theme-color" content="#007aff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rhinua">
+    <meta property="og:title" content="About · Rhinua">
+    <meta property="og:description" content="Why Rhinua makes nasal dilators that fit your nose.">
+    <meta property="og:url" content="https://rhinua.com/about">
+    <meta property="og:image" content="https://rhinua.com/images/logo.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <img src="images/logo.png" alt="Rhinua" class="logo-img">
-                <span class="logo-text">Rhinua</span>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+        <div class="wrap">
+            <a class="brand" href="/" aria-label="Rhinua home">
+                <img class="logo-circle" src="/images/logo-256.png" alt="" width="34" height="34">
+                Rhinua
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="/about" aria-current="page">About</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <div class="container">
-        <div class="header">
-            <h1>About Rhinua</h1>
-        </div>
+    <main id="main">
+        <div class="wrap">
+            <div class="page-head">
+                <h1>About Rhinua</h1>
+                <p class="lead">Noses are as different as faces. Your dilator should be too.</p>
+            </div>
+            <div class="card prose narrow">
+                <h2>Why we started</h2>
+                <p>Most nasal dilators come in a few sizes and fit nobody quite right. Too tight and they hurt; too loose and they fall out. We make each one to fit the nose it's for.</p>
 
-        <div class="content">
-            <h2>Our Mission</h2>
-            <p>At Rhinua, we believe fit matters. Traditional nasal dilators follow a one-size-fits-all approach, but noses are as unique as fingerprints. That's why we've combined cutting-edge AR technology with precision 3D printing to create custom-fitted nasal dilators engineered specifically for your anatomy.</p>
-            
-            <h2>The Technology</h2>
-            <p>Our app uses Apple's ARKit facial scanning technology to capture precise measurements of your nasal geometry. Advanced algorithms calculate the optimal dimensions for your custom dilator, ensuring a perfect fit tailored to your unique structure.</p>
-            
-            <h2>Medical-Grade Quality</h2>
-            <p>Every Rhinua nasal dilator is 3D printed using medical-grade PA12 material. This biocompatible material is durable, comfortable, and safe for extended use.</p>
-            
-            <h2>Simple, Personalized Process</h2>
-            <p>From scan to delivery, we've streamlined the entire experience. Download the app, scan your nose in seconds, place your order, and receive your custom-fitted dilator at your door. No appointments, no waiting rooms, just a personalized fit engineered for you.</p>
+                <h2>How it works</h2>
+                <p>The Rhinua app uses your iPhone's Face ID camera to measure the shape of your nose. You scan a few times, and once 3 scans agree, we know your size.</p>
+
+                <h2>How it's made</h2>
+                <p>Each dilator is 3D-printed in PA12, a strong, lightweight nylon, to your measurements, then shipped to your door.</p>
+
+                <h2>Made with you</h2>
+                <p>After it arrives, the app asks how it fits. Your answers help us make the next one better, for you and for everyone.</p>
+            </div>
         </div>
-    </div>
+    </main>
 
     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Rhinua</h4>
-                <p>Designed by you. Engineered for you.</p>
-            </div>
-            <div class="footer-section">
-                <h4>Legal</h4>
-                <ul>
-                    <li><a href="privacy.html">Privacy Policy</a></li>
-                    <li><a href="terms.html">Terms of Service</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Company</h4>
-                <ul>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Rhinua. All rights reserved.</p>
+        <div class="wrap">
+            <ul>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/terms">Terms</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="mailto:rhinua.help@gmail.com">rhinua.help@gmail.com</a></li>
+            </ul>
+            <p>&copy; <span data-year>2026</span> Rhinua</p>
         </div>
     </footer>
+    <script>document.querySelectorAll("[data-year]").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>

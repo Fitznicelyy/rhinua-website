@@ -2,152 +2,113 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rhinua - Designed by you. Engineered for you.</title>
-    
-    <!-- Favicons -->
-    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-    
-    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rhinua · A nasal dilator made to fit your nose</title>
+    <meta name="description" content="Rhinua is a nasal dilator 3D-printed to fit your nose, sized from a scan on your iPhone. Designed by you. Engineered for you.">
+    <meta name="theme-color" content="#007aff">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Rhinua">
+    <meta property="og:title" content="Rhinua · A nasal dilator made to fit your nose">
+    <meta property="og:description" content="3D-printed to fit your nose, sized from a scan on your iPhone.">
+    <meta property="og:url" content="https://rhinua.com/">
+    <meta property="og:image" content="https://rhinua.com/images/logo.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="stylesheet" href="/site.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <img src="images/logo.png" alt="Rhinua" class="logo-img">
-                <span class="logo-text">Rhinua</span>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+        <div class="wrap">
+            <a class="brand" href="/" aria-label="Rhinua home">
+                <img class="logo-circle" src="/images/logo-256.png" alt="" width="34" height="34">
+                Rhinua
             </a>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
-    </nav>
+    </header>
 
-    <main class="main-content">
-        <!-- Home Section -->
-        <div class="hero">
-                <img src="images/logo.png" alt="Rhinua" class="hero-logo">
-                <h1>Rhinua</h1>
-                <p class="slogan">Designed by you. Engineered for you.</p>
-                
-                <div class="process-card">
-                    <h3 style="text-align: center; margin-bottom: 2rem; font-size: 1.3rem; color: #1f2937;">Custom Nasal Dilators, Perfectly Fitted</h3>
-                    
-                    <div class="process-steps">
-                        <div class="process-step">
-                            <div class="step-number">1</div>
-                            <div class="step-content">
-                                <h4>Download & Scan</h4>
-                                <p>Use our AR app to precisely scan your nose geometry</p>
-                            </div>
-                        </div>
-                        
-                        <div class="step-arrow">→</div>
-                        
-                        <div class="process-step">
-                            <div class="step-number">2</div>
-                            <div class="step-content">
-                                <h4>Order Custom Fit</h4>
-                                <p>Order your personalized nasal dilator based on your scan</p>
-                            </div>
-                        </div>
-                        
-                        <div class="step-arrow">→</div>
-                        
-                        <div class="process-step">
-                            <div class="step-number">3</div>
-                            <div class="step-content">
-                                <h4>3D Printed</h4>
-                                <p>Your dilator is custom 3D printed to your exact measurements</p>
-                            </div>
-                        </div>
-                        
-                        <div class="step-arrow">→</div>
-                        
-                        <div class="process-step">
-                            <div class="step-number">4</div>
-                            <div class="step-content">
-                                <h4>Delivered</h4>
-                                <p>Receive your custom-fit nasal dilator, shipped to your door</p>
-                            </div>
-                        </div>
+    <main id="main">
+        <div class="wrap">
+            <section class="hero" aria-labelledby="hero-title">
+                <img class="logo-circle" src="/images/logo-256.png" alt="" width="120" height="120">
+                <h1 id="hero-title">Rhinua</h1>
+                <p class="tagline">Designed by you. Engineered for you.</p>
+                <p class="lead">A nasal dilator 3D-printed to fit your nose, sized from a scan on your iPhone.</p>
+                <span class="button button-soon" role="note">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                    Coming soon to the App Store
+                </span>
+                <p class="note muted">Needs an iPhone with Face ID.</p>
+            </section>
+
+            <section aria-labelledby="how-title">
+                <div class="section-head">
+                    <h2 id="how-title">How it works</h2>
+                </div>
+                <ol class="grid steps">
+                    <li class="card">
+                        <span class="step-num" aria-hidden="true">1</span>
+                        <h3>Scan your nose</h3>
+                        <p>The app guides you through a quick scan. We need 3 scans that agree to find your perfect fit.</p>
+                    </li>
+                    <li class="card">
+                        <span class="step-num" aria-hidden="true">2</span>
+                        <h3>Order your fit</h3>
+                        <p>Your dilator is 3D-printed to your size and shipped to your door.</p>
+                    </li>
+                    <li class="card">
+                        <span class="step-num" aria-hidden="true">3</span>
+                        <h3>Tell us how it fits</h3>
+                        <p>Let us know how it feels, and order the same part again any time.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <section aria-labelledby="why-title">
+                <div class="section-head">
+                    <h2 id="why-title">Why custom</h2>
+                    <p class="lead">Store-bought dilators come in a few sizes. Noses don't.</p>
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                        <h3>Fits your nose</h3>
+                        <p>Sized from your own measurements, not an average.</p>
+                    </div>
+                    <div class="card">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 5.5h3"/></svg>
+                        <h3>Just your iPhone</h3>
+                        <p>The Face ID camera does the measuring. No appointments, no molds.</p>
+                    </div>
+                    <div class="card">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg>
+                        <h3>Private by design</h3>
+                        <p>We keep only what's needed to make your part. <a href="/privacy">Privacy Policy</a></p>
                     </div>
                 </div>
-
-                <div class="features-card">
-                    <div class="features-grid">
-                        <div class="feature">
-                            <svg class="feature-icon" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                            </svg>
-                            <h3>Perfect Fit</h3>
-                            <p>3D printed to your exact nasal measurements</p>
-                        </div>
-                        <div class="feature">
-                            <svg class="feature-icon" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
-                            </svg>
-                            <h3>AR Precision</h3>
-                            <p>Advanced scanning technology for accurate measurements</p>
-                        </div>
-                        <div class="feature">
-                            <svg class="feature-icon" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-                            </svg>
-                            <h3>Easy Process</h3>
-                            <p>Simple 4-step journey from scan to delivery</p>
-                        </div>
-                        <div class="feature">
-                            <svg class="feature-icon" fill="currentColor" viewBox="0 0 24 24">
-                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                            </svg>
-                            <h3>Medical-Grade Material</h3>
-                            <p>Biocompatible PA12 for durability and comfort</p>
-                        </div>
-                    </div>
-                    
-                    <a href="#" class="download-button" onclick="downloadApp()">
-                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-                        </svg>
-                        Download on App Store
-                    </a>
-                </div>
-            </div>
+            </section>
         </div>
     </main>
 
     <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>Rhinua</h4>
-                <p>Designed by you. Engineered for you.</p>
-            </div>
-            <div class="footer-section">
-                <h4>Legal</h4>
-                <ul>
-                    <li><a href="privacy.html">Privacy Policy</a></li>
-                    <li><a href="terms.html">Terms of Service</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h4>Company</h4>
-                <ul>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 Rhinua. All rights reserved.</p>
+        <div class="wrap">
+            <ul>
+                <li><a href="/privacy">Privacy</a></li>
+                <li><a href="/terms">Terms</a></li>
+                <li><a href="/contact">Contact</a></li>
+                <li><a href="mailto:rhinua.help@gmail.com">rhinua.help@gmail.com</a></li>
+            </ul>
+            <p>&copy; <span data-year>2026</span> Rhinua</p>
         </div>
     </footer>
-
-    <script src="index.js"></script>
+    <script>document.querySelectorAll("[data-year]").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
 </body>
 </html>
