@@ -39,321 +39,131 @@
         <div class="wrap">
             <article class="card legal">
                 <h1>Privacy Policy</h1>
-                <p class="updated">Last Updated: October 2025</p>
+                <p class="updated">Last updated: November 17, 2026</p>
                 <nav class="toc" aria-labelledby="toc-title">
                     <h2 id="toc-title">Contents</h2>
                     <ol>
-                        <li><a href="#s1">1. Introduction</a></li>
-                        <li><a href="#s2">2. Information We Collect</a></li>
-                        <li><a href="#s3">3. How We Use Your Information</a></li>
-                        <li><a href="#s4">4. How We Share Your Information</a></li>
-                        <li><a href="#s5">5. Data Retention</a></li>
-                        <li><a href="#s6">6. Biometric Data</a></li>
-                        <li><a href="#s7">7. Data Security</a></li>
-                        <li><a href="#s8">8. Your Rights and Choices</a></li>
-                        <li><a href="#s9">9. Children's Privacy</a></li>
-                        <li><a href="#s10">10. California Privacy Rights (CCPA/CPRA)</a></li>
-                        <li><a href="#s11">11. European Privacy Rights (GDPR)</a></li>
-                        <li><a href="#s12">12. Third-Party Links</a></li>
-                        <li><a href="#s13">13. Changes to This Privacy Policy</a></li>
-                        <li><a href="#s14">14. Do Not Track Signals</a></li>
-                        <li><a href="#s15">15. International Users</a></li>
-                        <li><a href="#s16">16. Contact Us</a></li>
-                        <li><a href="#s17">17. Data Protection Officer</a></li>
-                        <li><a href="#s18">18. Your Consent</a></li>
+                        <li><a href="#s1">1. Who we are</a></li>
+                        <li><a href="#s2">2. What we collect</a></li>
+                        <li><a href="#s3">3. How we use your information</a></li>
+                        <li><a href="#s4">4. Who we share it with</a></li>
+                        <li><a href="#s5">5. Face data from the TrueDepth camera</a></li>
+                        <li><a href="#s6">6. How long we keep it</a></li>
+                        <li><a href="#s7">7. Your choices and rights</a></li>
+                        <li><a href="#s8">8. Your state privacy rights</a></li>
+                        <li><a href="#s9">9. Security</a></li>
+                        <li><a href="#s10">10. Children</a></li>
+                        <li><a href="#s11">11. Outside the United States</a></li>
+                        <li><a href="#s12">12. Changes to this policy</a></li>
+                        <li><a href="#s13">13. Contact us</a></li>
                     </ol>
                 </nav>
-        <h2 id="s1">1. Introduction</h2>
-        <p>Rhinua ("we," "our," or "us") respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application ("App").</p>
-        <p>By using the App, you consent to the data practices described in this policy.</p>
+                <div class="summary">
+                    <h2 id="short">The short version</h2>
+                    <ul>
+                        <li>The app uses your iPhone's Face ID camera to measure your nose. Camera images and the face model never leave your phone; we receive only measurements.</li>
+                        <li>We use your information to size, make and ship your dilator, and to get better at sizing.</li>
+                        <li>We never sell your information or use it for advertising.</li>
+                        <li>You can delete your account and your data in the app at any time.</li>
+                    </ul>
+                </div>
 
-        <h2 id="s2">2. Information We Collect</h2>
+                <h2 id="s1">1. Who we are</h2>
+                <p>Rhinua ("Rhinua," "we," "us") makes the Rhinua iPhone app (the "App") and custom-fitted nasal dilators. This policy explains what information we collect through the App, rhinua.com and any orders, how we use it, and the choices you have. Questions? Email <a href="mailto:rhinua.help@gmail.com">rhinua.help@gmail.com</a>.</p>
 
-        <h3>2.1 Account Information</h3>
-        <p>When you create an account using Apple or Google authentication:</p>
-        <ul>
-            <li>Email address (provided by Apple or Google)</li>
-            <li>Authentication token (managed by Firebase)</li>
-            <li>Account creation date</li>
-        </ul>
-        <p><strong>We do not store your login credentials.</strong> Authentication is handled entirely through Firebase Authentication services.</p>
+                <h2 id="s2">2. What we collect</h2>
+                <h3>2.1 Your account</h3>
+                <p>You sign in with Apple or Google. We receive your name and email address as they provide them (Apple may give us a private relay address) and a user ID. We never see or store your password.</p>
 
-        <h3>2.2 Facial Scan Data</h3>
-        <p>When you use our facial scanning feature:</p>
-        <ul>
-            <li><strong>What we collect:</strong> The App uses ARKit to capture your facial structure and take nasal measurements</li>
-            <li><strong>What we process:</strong> Calculated geometric measurements of your nose</li>
-            <li><strong>What we store:</strong> Only the final calculated measurements needed for manufacturing your device</li>
-            <li><strong>What we DO NOT store:</strong> We do not store facial images, photographs, or raw biometric facial data</li>
-        </ul>
-        <p>The facial scanning occurs entirely on your device using Apple's ARKit technology. Only the calculated measurements are transmitted to our servers.</p>
+                <h3>2.2 Your scans</h3>
+                <p>A scan uses your iPhone's TrueDepth (Face ID) camera through Apple's ARKit. The camera images and the 3D face model ARKit creates are processed on your phone; they are not saved and are not sent to us.</p>
+                <p>From them, the App calculates measurements of your nose, such as its width and the size and shape of your nostrils, in millimeters. For each scan we receive and store:</p>
+                <ul>
+                    <li>those measurements, including the measurements from each moment of the scan;</li>
+                    <li>a quality score and any warnings about the scan;</li>
+                    <li>the date and time, and the App version.</li>
+                </ul>
+                <p>We keep your scans with your account so we can compare them (we need 3 scans that agree to find your fit), make your dilator, and let you order the same part again.</p>
 
-        <h3>2.3 Order Information</h3>
-        <p>When you place an order, we collect and store the following in Firebase:</p>
-        <ul>
-            <li>Order creation and update timestamps</li>
-            <li>Product specifications (color, material)</li>
-            <li>Measurement ID and name (reference to your scan)</li>
-            <li>Order status</li>
-            <li>Order version</li>
-            <li>Payment Intent ID (from Stripe)</li>
-            <li>Stripe Customer ID</li>
-            <li>Total amount</li>
-        </ul>
-        <p><strong>What we send to our business email for order fulfillment:</strong></p>
-        <ul>
-            <li>Your name, email, phone number</li>
-            <li>Shipping address</li>
-            <li>Product details (material, color, measurement name)</li>
-            <li>Payment details (Payment Intent ID, Customer ID, amount)</li>
-            <li>Measurement data file (measurements.scad) containing the geometric calculations for manufacturing</li>
-        </ul>
-        <p>The email containing this information, including the measurement file, is automatically deleted after 30 days.</p>
+                <h3>2.3 Your orders</h3>
+                <p>When you order, we collect your name, email address, phone number (optional), shipping address, the options you chose, the price, the order's status, and which scan it was made from. Your card details go directly to our payment processor, Stripe; we never see or store them.</p>
 
-        <h3>2.4 Payment Information</h3>
-        <p><strong>We do not collect or store your payment card details.</strong> All payment processing is handled securely by Stripe, a third-party payment processor. We only store:</p>
-        <ul>
-            <li>Payment Intent ID (order reference from Stripe)</li>
-            <li>Stripe Customer ID (for order tracking)</li>
-            <li>Total amount paid</li>
-        </ul>
-        <p>Stripe collects and securely processes:</p>
-        <ul>
-            <li>Credit/debit card information</li>
-            <li>Billing address</li>
-            <li>Complete payment transaction details</li>
-        </ul>
-        <p>Please refer to Stripe's Privacy Policy for information on how they handle your payment data.</p>
+                <h3>2.4 Fit feedback</h3>
+                <p>If you answer "How does it fit?" in the App, we store your answer, any note you add, and the order and scan it relates to.</p>
 
-        <h3>2.5 Automatically Collected Information</h3>
-        <p>We may automatically collect certain technical information:</p>
-        <ul>
-            <li>Device type and operating system</li>
-            <li>App version</li>
-            <li>Crash reports and error logs</li>
-            <li>Usage statistics (through Firebase Analytics)</li>
-        </ul>
+                <h3>2.5 Messages to us</h3>
+                <p>If you email us, we keep the email and our reply so we can help you.</p>
 
-        <h2 id="s3">3. How We Use Your Information</h2>
+                <h3>2.6 Technical information</h3>
+                <p>Our server keeps basic logs (such as the time of a request and the IP address it came from) to keep the service running and secure. The App does not include advertising or analytics tools and does not track you across other companies' apps or websites. rhinua.com does not use cookies.</p>
 
-        <h3>3.1 Order Fulfillment</h3>
-        <ul>
-            <li>Manufacturing your custom nasal dilator based on your measurements</li>
-            <li>Processing and shipping your order</li>
-            <li>Communicating with you about your order status</li>
-        </ul>
+                <h3>2.7 On your phone</h3>
+                <p>To save you typing, the App keeps your latest scan's measurements and your last shipping details on your phone. The scan is removed when you sign out; the shipping details stay until you delete the App.</p>
 
-        <h3>3.2 Service Operations</h3>
-        <ul>
-            <li>Providing and maintaining the App</li>
-            <li>Authenticating your account</li>
-            <li>Improving App functionality and user experience</li>
-            <li>Troubleshooting technical issues</li>
-        </ul>
+                <h2 id="s3">3. How we use your information</h2>
+                <ul>
+                    <li>To size your dilator: checking each scan's quality and combining your scans to find your fit.</li>
+                    <li>To make, ship and support your order, and to tell you about it.</li>
+                    <li>To run the App: signing you in, keeping your scans and orders, and fixing problems.</li>
+                    <li>To improve our sizing and products, using scan measurements and fit feedback.</li>
+                    <li>To keep the service secure, prevent fraud, and meet legal obligations.</li>
+                </ul>
+                <p>We do not sell your personal information, share it for targeted advertising, or use your scans to identify you.</p>
 
-        <h3>3.3 Communication</h3>
-        <ul>
-            <li>Sending order confirmations and updates</li>
-            <li>Responding to your inquiries</li>
-            <li>Providing customer support</li>
-        </ul>
-        <p>We will never sell your information to third parties for marketing purposes.</p>
+                <h2 id="s4">4. Who we share it with</h2>
+                <p>Only with companies that help us run Rhinua, and only what each one needs:</p>
+                <ul>
+                    <li><strong>Google Firebase</strong>: sign-in and our database (accounts, scans, orders and fit feedback).</li>
+                    <li><strong>Railway</strong>: hosts our server, which processes and stores scans.</li>
+                    <li><strong>Stripe</strong>: takes payments; receives your order and shipping details.</li>
+                    <li><strong>Resend</strong>: emails each order's details to us so we can fulfill it.</li>
+                    <li><strong>Apple and Google</strong>: sign-in; Apple also suggests addresses as you type your shipping address.</li>
+                    <li><strong>Manufacturing and shipping partners</strong>: the part design made from your measurements, and the shipping details needed to deliver it.</li>
+                </ul>
+                <p>We may also disclose information if the law requires it, to protect anyone's safety or our rights, or as part of a merger or sale of our business, in which case we will tell you before your information becomes subject to a different policy.</p>
 
-        <h2 id="s4">4. How We Share Your Information</h2>
+                <h2 id="s5">5. Face data from the TrueDepth camera</h2>
+                <p>Because the App uses the TrueDepth camera, here is exactly how we handle that information:</p>
+                <ul>
+                    <li><strong>Collected:</strong> ARKit face data is used on your phone, only during a scan, to calculate the nose measurements in Section 2.2. Camera images and face models are not stored or sent.</li>
+                    <li><strong>Used:</strong> only to size and make your dilator and to improve our sizing.</li>
+                    <li><strong>Shared:</strong> only the measurements, and only with the service providers in Section 4. Never sold, never used for advertising or marketing, never used to identify you.</li>
+                    <li><strong>Kept:</strong> as described in Section 6.</li>
+                </ul>
+                <p>Some U.S. state laws treat measurements of face geometry as biometric information. We handle scan measurements with that level of care wherever you live.</p>
 
-        <h3>4.1 Third-Party Service Providers</h3>
-        <p>We share information with trusted third parties who assist in operating our service:</p>
-        
-        <p><strong>Firebase (Google):</strong></p>
-        <ul>
-            <li>Stores account authentication data</li>
-            <li>Stores order information</li>
-            <li>Provides app analytics</li>
-            <li>Privacy Policy: https://firebase.google.com/support/privacy</li>
-        </ul>
+                <h2 id="s6">6. How long we keep it</h2>
+                <ul>
+                    <li><strong>Account, scans and fit feedback:</strong> while your account is open. They are deleted when you delete your account, or after 3 years with no activity on your account, whichever comes first.</li>
+                    <li><strong>Order and payment records:</strong> as long as needed for tax, accounting and legal reasons (usually up to 7 years), even after you delete your account.</li>
+                    <li><strong>Server logs:</strong> for a short time, set by our hosting provider.</li>
+                </ul>
 
-        <p><strong>Stripe:</strong></p>
-        <ul>
-            <li>Processes payments securely</li>
-            <li>We do not have access to your full payment details</li>
-            <li>Privacy Policy: https://stripe.com/privacy</li>
-        </ul>
+                <h2 id="s7">7. Your choices and rights</h2>
+                <ul>
+                    <li><strong>Delete your account:</strong> in the App, go to Profile, then Delete account. This deletes your account, scans, orders and fit feedback from our systems, apart from the records we must keep (Section 6).</li>
+                    <li><strong>See, copy or correct your information:</strong> email us and we will help.</li>
+                    <li><strong>Stop scanning:</strong> scanning only happens when you start it.</li>
+                </ul>
+                <p>We answer requests within 45 days, may ask you to confirm it's you, and will never treat you differently for using your rights.</p>
 
-        <p><strong>SendGrid/Railway:</strong></p>
-        <ul>
-            <li>Delivers order information via email to our business</li>
-            <li>Measurement data sent via email is automatically deleted after 30 days</li>
-            <li>Privacy Policy: https://www.twilio.com/legal/privacy (SendGrid)</li>
-        </ul>
+                <h2 id="s8">8. Your state privacy rights</h2>
+                <p>Depending on where you live (for example California, Colorado, Connecticut, Virginia, Texas, Washington or Illinois), you may have the right to know what we collect and why, get a copy, correct it, delete it, and opt out of its sale or use for targeted advertising (we do neither). You can also have an authorized agent ask for you. To use these rights, email us with "Privacy request" in the subject. If we turn down your request, you can appeal by replying to our answer.</p>
 
-        <p><strong>Third-Party 3D Printing Services:</strong></p>
-        <ul>
-            <li>Receives only the geometric measurements necessary to manufacture your device</li>
-            <li>Does not receive any identifying personal information beyond shipping address</li>
-        </ul>
+                <h2 id="s9">9. Security</h2>
+                <p>Information is encrypted in transit (HTTPS), our database only lets each person reach their own data, and only the people who need it can see it. No system is perfectly secure, so we can't promise absolute security, but we will tell you as the law requires if your information is affected by a breach.</p>
 
-        <h3>4.2 Legal Requirements</h3>
-        <p>We may disclose your information if required to:</p>
-        <ul>
-            <li>Comply with legal obligations, court orders, or government requests</li>
-            <li>Enforce our Terms of Service</li>
-            <li>Protect our rights, property, or safety</li>
-            <li>Prevent fraud or illegal activities</li>
-        </ul>
+                <h2 id="s10">10. Children</h2>
+                <p>Rhinua is for adults 18 and over. We do not knowingly collect information from anyone under 18. If you think we have, email us and we will delete it.</p>
 
-        <h3>4.3 Business Transfers</h3>
-        <p>If Rhinua is involved in a merger, acquisition, or sale of assets, your information may be transferred. We will notify you before your information becomes subject to a different privacy policy.</p>
+                <h2 id="s11">11. Outside the United States</h2>
+                <p>Rhinua is based in, and intended for people in, the United States, and your information is stored and processed there.</p>
 
-        <h2 id="s5">5. Data Retention</h2>
-        <ul>
-            <li><strong>Order information in Firebase:</strong> Retained as long as necessary for business, legal, and warranty purposes</li>
-            <li><strong>Order email (with measurement file and customer details):</strong> Automatically deleted after 30 days</li>
-            <li><strong>Account information:</strong> Retained until you delete your account</li>
-            <li><strong>Facial scan data:</strong> Not retained on our servers; only calculated measurements are kept in the email (deleted after 30 days)</li>
-        </ul>
+                <h2 id="s12">12. Changes to this policy</h2>
+                <p>If we change this policy, we will update the date at the top. For important changes, we will tell you in the App or by email before they take effect.</p>
 
-        <h2 id="s6">6. Biometric Data</h2>
-
-        <h3>6.1 Facial Scanning</h3>
-        <p>Our App uses ARKit to scan your face for nasal measurements. Important details:</p>
-        <ul>
-            <li>Scanning occurs entirely on your device</li>
-            <li>We do not store facial images or raw biometric identifiers</li>
-            <li>Only calculated geometric measurements are transmitted and stored</li>
-            <li>You have full control over when scanning occurs</li>
-            <li>You can delete your account and associated data at any time</li>
-        </ul>
-
-        <h3>6.2 State-Specific Biometric Rights</h3>
-        <p>Some jurisdictions have specific laws regarding biometric data:</p>
-        <p><strong>Illinois (BIPA):</strong> While we do not store biometric identifiers as defined under BIPA, we want you to know that you have rights regarding any biometric data collection, including the right to know how your data is used and the right to consent.</p>
-        <p><strong>California (CCPA/CPRA):</strong> California residents have specific rights detailed in Section 10 below.</p>
-        <p><strong>Texas:</strong> Texas residents have rights under the Texas Capture or Use of Biometric Identifier Act.</p>
-
-        <h2 id="s7">7. Data Security</h2>
-        <p>We implement reasonable security measures to protect your information:</p>
-        <ul>
-            <li>Secure data transmission using encryption (HTTPS/TLS)</li>
-            <li>Firebase security rules to protect stored data</li>
-            <li>Payment data handled exclusively by PCI-compliant Stripe</li>
-            <li>Limited access to personal information within our organization</li>
-            <li>Automatic deletion of sensitive measurement data after 30 days</li>
-        </ul>
-        <p>However, no method of transmission or storage is 100% secure. We cannot guarantee absolute security.</p>
-
-        <h2 id="s8">8. Your Rights and Choices</h2>
-
-        <h3>8.1 Access and Correction</h3>
-        <p>You have the right to:</p>
-        <ul>
-            <li>Access the personal information we hold about you</li>
-            <li>Request correction of inaccurate information</li>
-            <li>Request a copy of your data</li>
-        </ul>
-        <p>Contact us at rhinua.help@gmail.com to exercise these rights.</p>
-
-        <h3>8.2 Account Deletion</h3>
-        <p>You may delete your account at any time through the App settings. Upon deletion:</p>
-        <ul>
-            <li>Your account information will be removed</li>
-            <li>Associated order history will be deleted</li>
-            <li>Some information may be retained as required by law or for legitimate business purposes</li>
-        </ul>
-
-        <h3>8.3 Opt-Out of Communications</h3>
-        <p>You can opt out of non-essential communications by:</p>
-        <ul>
-            <li>Adjusting your notification settings in the App</li>
-            <li>Contacting us at rhinua.help@gmail.com</li>
-        </ul>
-        <p>You cannot opt out of essential order-related communications.</p>
-
-        <h2 id="s9">9. Children's Privacy</h2>
-        <p>Our App is not intended for use by anyone under the age of 18. We do not knowingly collect personal information from children. If we discover that we have collected information from a child under 18, we will delete it immediately.</p>
-
-        <h2 id="s10">10. California Privacy Rights (CCPA/CPRA)</h2>
-        <p>If you are a California resident, you have additional rights:</p>
-
-        <h3>10.1 Right to Know</h3>
-        <p>You have the right to request information about:</p>
-        <ul>
-            <li>Categories of personal information we collect</li>
-            <li>Purposes for collecting personal information</li>
-            <li>Categories of third parties with whom we share information</li>
-            <li>Specific pieces of personal information we hold about you</li>
-        </ul>
-
-        <h3>10.2 Right to Delete</h3>
-        <p>You have the right to request deletion of your personal information, subject to certain exceptions.</p>
-
-        <h3>10.3 Right to Opt-Out</h3>
-        <p>We do not sell personal information. If this changes, we will update this policy and provide an opt-out mechanism.</p>
-
-        <h3>10.4 Right to Non-Discrimination</h3>
-        <p>We will not discriminate against you for exercising your privacy rights.</p>
-
-        <h3>10.5 How to Exercise Your Rights</h3>
-        <p>To exercise these rights, contact us at rhinua.help@gmail.com. We will verify your identity before processing your request.</p>
-
-        <h2 id="s11">11. European Privacy Rights (GDPR)</h2>
-        <p>If you are in the European Economic Area (EEA), you have rights under GDPR:</p>
-
-        <h3>11.1 Legal Basis for Processing</h3>
-        <p>We process your data based on:</p>
-        <ul>
-            <li><strong>Consent:</strong> For facial scanning and measurement collection</li>
-            <li><strong>Contract:</strong> To fulfill your order</li>
-            <li><strong>Legitimate interests:</strong> To operate and improve our service</li>
-        </ul>
-
-        <h3>11.2 Your Rights</h3>
-        <p>You have the right to:</p>
-        <ul>
-            <li>Access your personal data</li>
-            <li>Rectify inaccurate data</li>
-            <li>Erase your data ("right to be forgotten")</li>
-            <li>Restrict processing</li>
-            <li>Data portability</li>
-            <li>Object to processing</li>
-            <li>Withdraw consent at any time</li>
-        </ul>
-
-        <h3>11.3 Data Transfers</h3>
-        <p>Your information may be transferred to and processed in the United States. We ensure appropriate safeguards are in place for international transfers.</p>
-
-        <h3>11.4 Supervisory Authority</h3>
-        <p>You have the right to lodge a complaint with your local data protection authority.</p>
-
-        <h2 id="s12">12. Third-Party Links</h2>
-        <p>Our App may contain links to third-party websites or services. We are not responsible for the privacy practices of these third parties. We encourage you to review their privacy policies.</p>
-
-        <h2 id="s13">13. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Changes will be effective immediately upon posting in the App. We will notify you of significant changes through:</p>
-        <ul>
-            <li>In-app notifications</li>
-            <li>Email notifications</li>
-            <li>Updated "Last Updated" date</li>
-        </ul>
-        <p>Your continued use of the App after changes constitutes acceptance of the updated policy.</p>
-
-        <h2 id="s14">14. Do Not Track Signals</h2>
-        <p>Our App does not currently respond to "Do Not Track" signals from browsers.</p>
-
-        <h2 id="s15">15. International Users</h2>
-        <p>Our service is operated from the United States. If you are accessing the App from outside the United States, your information will be transferred to, stored, and processed in the United States. By using the App, you consent to this transfer.</p>
-
-        <h2 id="s16">16. Contact Us</h2>
-        <p>If you have questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:</p>
-        <p><strong>Rhinua</strong><br>
-        Email: rhinua.help@gmail.com</p>
-        <p>For privacy-specific inquiries, please use the subject line "Privacy Inquiry."</p>
-
-        <h2 id="s17">17. Data Protection Officer</h2>
-        <p>If required by law, we will appoint a Data Protection Officer. Contact information will be provided here when applicable.</p>
-
-        <h2 id="s18">18. Your Consent</h2>
-        <p>By using our App, you consent to our Privacy Policy and agree to its terms.</p>
-    
+                <h2 id="s13">13. Contact us</h2>
+                <p>Rhinua<br>Email: <a href="mailto:rhinua.help@gmail.com">rhinua.help@gmail.com</a></p>
             </article>
         </div>
     </main>

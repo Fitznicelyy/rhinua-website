@@ -388,3 +388,13 @@ section { padding-top: 64px; }
 
 ol.steps { list-style: none; padding: 0; margin: 0; }
 .center { text-align: center; }
+
+.summary {
+    margin: 24px 0 8px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    border: 1px solid var(--brand);
+    background: color-mix(in srgb, var(--brand) 8%, transparent);
+}
+.summary h2 { font-size: 18px; margin: 0 0 8px; }
+.summary ul { margin: 0; }
