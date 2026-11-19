@@ -16,6 +16,7 @@
     --bar: rgba(255, 255, 255, 0.6);
     --hairline: rgba(0, 0, 0, 0.1);
     --focus: #0062cc;
+    --edge: #cfe4ff;
     --radius: 16px;
     --button: 56px;
     --rounded: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
@@ -37,12 +38,18 @@
         --bar: rgba(10, 10, 14, 0.55);
         --hairline: rgba(255, 255, 255, 0.14);
         --focus: #66b0ff;
+        --edge: #0b1830;
     }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
 
-html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
+html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 80px;
+    /* What shows past the page when it bounces: the gradient's mid tone. */
+    background-color: var(--edge);
+}
 
 body {
     margin: 0;
@@ -53,16 +60,22 @@ body {
     font-size: 17px;
     line-height: 1.55;
     color: var(--text);
-    background-color: var(--bg-base);
+    background-color: transparent; /* html paints the edges; the gradient sits between */
     -webkit-font-smoothing: antialiased;
 }
 
 /* The app's AppBackground: brand blue at 60% into white (or black) at 80%,
    top-left to bottom-right. Fixed so it stays put as the page scrolls. */
+/* The gradient covers the whole screen, including under Safari's bars and
+   the rounded corners (viewport-fit=cover); lvh is the tallest viewport, so
+   it still reaches the bottom when the toolbar hides. */
 body::before {
     content: "";
     position: fixed;
-    inset: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100lvh;
     z-index: -1;
     background: linear-gradient(to bottom right, rgba(0, 122, 255, 0.6), var(--bg-end)), var(--bg-base);
 }
@@ -96,7 +109,7 @@ img { max-width: 100%; height: auto; }
     width: 100%;
     max-width: 1040px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left));
 }
 
 /* ---------- Top bar ---------- */
@@ -110,6 +123,8 @@ img { max-width: 100%; height: auto; }
     backdrop-filter: saturate(180%) blur(20px);
     border-bottom: 1px solid var(--hairline);
 }
+
+.topbar { padding-top: env(safe-area-inset-top); }
 
 .topbar .wrap {
     display: flex;
@@ -345,7 +360,7 @@ section { padding-top: 64px; }
     justify-content: space-between;
     gap: 8px 24px;
     padding-top: 22px;
-    padding-bottom: 22px;
+    padding-bottom: calc(22px + env(safe-area-inset-bottom));
 }
 .footer ul {
     display: flex;
@@ -370,7 +385,7 @@ section { padding-top: 64px; }
 }
 
 @media (max-width: 420px) {
-    .wrap { padding: 0 16px; }
+    .wrap { padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); }
     .brand { font-size: 19px; gap: 8px; }
     .topbar nav a { padding: 0 10px; font-size: 15px; }
     .card { padding: 20px; }
